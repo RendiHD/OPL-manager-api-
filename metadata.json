@@ -1,0 +1,6 @@
+{
+  "name": "OPL Manager",
+  "description": "Manage PlayStation 2 ISOs and metadata.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
